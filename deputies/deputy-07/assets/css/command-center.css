@@ -166,14 +166,3 @@ body.command-center-page{background:#f3f7f8;color:#294657}
 @media(max-width:900px){.command-center-page .cc-layout{width:calc(100% - 24px);margin:15px auto 28px}}
 @media(max-width:760px){.command-center-page #ops-back-to-top{left:14px;bottom:calc(86px + env(safe-area-inset-bottom));width:42px;height:42px;border-radius:12px}}
 @media(prefers-reduced-motion:reduce){.command-center-page #ops-back-to-top{transition:none}}
-
-/* گروه‌بندی سلسله‌مراتبی منوی کناری نظام مسائل معاونت */
-.cc-sidebar .cc-side-group,.cp-sidebar .cp-side-group{display:block;margin:3px 0;padding:0;border:1px solid #e3ebee;border-radius:8px;background:#fbfdfe}
-.cc-sidebar .cc-side-group>summary,.cp-sidebar .cp-side-group>summary{padding:9px 10px;color:#365e70;font-size:10px;font-weight:800;cursor:pointer;list-style:none}
-.cc-sidebar .cc-side-group>summary::-webkit-details-marker,.cp-sidebar .cp-side-group>summary::-webkit-details-marker{display:none}
-.cc-sidebar .cc-side-group>summary:after,.cp-sidebar .cp-side-group>summary:after{content:'＋';float:left;color:#8ba2ad}
-.cc-sidebar .cc-side-group[open]>summary:after,.cp-sidebar .cp-side-group[open]>summary:after{content:'−'}
-.cc-sidebar .cc-side-submenu,.cp-sidebar .cp-side-group>div{display:grid;gap:2px;padding:0 7px 7px}
-.cc-sidebar .cc-side-submenu a,.cp-sidebar .cp-side-group>div a{display:block;padding:7px 9px;border-radius:6px;color:#667f8a;font-size:9px;line-height:1.8}
-.cc-sidebar .cc-side-submenu a:hover,.cp-sidebar .cp-side-group>div a:hover{background:#eaf4f8;color:#176f91;font-weight:700}
-@media(max-width:760px){.cc-sidebar .cc-side-group,.cp-sidebar .cp-side-group{grid-column:1/-1}}
